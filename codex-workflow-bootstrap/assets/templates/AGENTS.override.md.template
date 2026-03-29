@@ -1,0 +1,16 @@
+# AGENTS.override.md
+
+## Local Scope
+
+- Path: `__OVERRIDE_PATH__`
+- Focus: __OVERRIDE_FOCUS__
+
+## Local Commands
+
+- Targeted test: `__OVERRIDE_TEST_COMMAND__`
+
+## Local Rules
+
+- Keep changes confined to this subtree unless the task clearly requires a broader refactor.
+- Preserve public interfaces used by adjacent modules unless explicitly asked to change them.
+- Document local quirks, fixtures, or edge cases here instead of bloating the root `AGENTS.md`.

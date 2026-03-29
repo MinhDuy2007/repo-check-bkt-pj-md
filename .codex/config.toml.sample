@@ -1,0 +1,19 @@
+# Copy to .codex/config.toml and adjust if needed.
+# Repo baseline:
+#   app root: web
+#   install: cd web && npm ci
+#   lint: cd web && npm run lint
+#   typecheck: cd web && npx tsc --noEmit
+#   test: no test script is configured yet
+#   build: cd web && npm run build
+# Keep web/AGENTS.md in scope for Next.js-specific work.
+
+model = "gpt-5.4"
+model_reasoning_effort = "xhigh"
+personality = "pragmatic"
+
+[windows]
+sandbox = "elevated"
+
+[features]
+multi_agent = true

@@ -1,0 +1,36 @@
+# PLANS.md
+
+Use this template for longer or riskier tasks.
+
+## Task
+
+- [State the requested outcome in one or two lines]
+
+## Context
+
+- [List the most relevant files, docs, commands, or error messages]
+
+## Constraints
+
+- [List architecture, compatibility, safety, or rollout constraints]
+
+## Plan
+
+1. [Step 1]
+2. [Step 2]
+3. [Step 3]
+
+## Validation
+
+- [Lint command]
+- [Test command]
+- [Typecheck or build command]
+
+## Risks and rollback
+
+- [What could go wrong?]
+- [How would you revert safely?]
+
+## Open questions
+
+- [Any unresolved point that blocks high confidence]

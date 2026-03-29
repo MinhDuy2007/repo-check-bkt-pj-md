@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Workflow Bootstrap"
+  short_description: "Scaffold AGENTS, plans, review rubrics, config samples, and repo workflow docs for Codex."
+  default_prompt: "Bootstrap this repository for a smoother Codex workflow without overwriting good existing conventions."

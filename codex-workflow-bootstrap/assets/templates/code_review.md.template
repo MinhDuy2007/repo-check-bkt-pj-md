@@ -1,0 +1,36 @@
+# code_review.md
+
+Review every non-trivial change against this rubric.
+
+## Correctness
+
+- Does the change do exactly what the task asked?
+- Are edge cases handled?
+- Are error paths correct?
+
+## Regression risk
+
+- Could this break existing callers, routes, migrations, or schemas?
+- Are adjacent modules impacted?
+
+## Testing
+
+- Were the right tests added or updated?
+- Were the relevant checks run?
+- Are test gaps called out explicitly?
+
+## Security and privacy
+
+- Does the change expand permissions, data access, or attack surface?
+- Are secrets, auth boundaries, and input validation handled correctly?
+
+## Performance and reliability
+
+- Does the change introduce avoidable latency, memory growth, or repeated work?
+- Are retries, timeouts, and failure modes appropriate?
+
+## Maintainability
+
+- Does the diff follow existing patterns?
+- Is the scope tight?
+- Are docs or comments updated where needed?

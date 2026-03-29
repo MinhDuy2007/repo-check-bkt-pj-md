@@ -1,0 +1,39 @@
+# AGENTS.md
+
+## Mission
+
+- Work inside __PROJECT_NAME__ without breaking existing conventions.
+- Prefer the smallest safe change that solves the task.
+
+## Repo Map
+
+__REPO_MAP_LINES__
+
+## Commands
+
+- Install: `__INSTALL_COMMAND__`
+- Dev: `__DEV_COMMAND__`
+- Lint: `__LINT_COMMAND__`
+- Test: `__TEST_COMMAND__`
+- Typecheck: `__TYPECHECK_COMMAND__`
+- Build: `__BUILD_COMMAND__`
+
+## Working Agreements
+
+- Start with a plan for ambiguous or multi-step tasks.
+- Preserve existing patterns before introducing new abstractions.
+- Update tests and docs when behavior changes.
+- Keep diffs scoped and easy to review.
+
+## Constraints
+
+__CONSTRAINT_LINES__
+
+## Done When
+
+__DONE_WHEN_LINES__
+
+## References
+
+- Use `PLANS.md` for longer execution plans.
+- Use `code_review.md` for review criteria.
